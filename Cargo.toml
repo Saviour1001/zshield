@@ -41,7 +41,7 @@ anyhow = "1"
 tracing = "0.1"
 tracing-subscriber = { version = "0.3", features = ["env-filter"] }
 indicatif = "0.17"
-secrecy = { version = "0.8", features = ["serde"] }
+secrecy = { version = "0.10", features = ["serde"] }
 bip39 = { version = "2", features = ["rand"] }
 subtle = "2"
 hex = "0.4"
