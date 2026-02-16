@@ -1,0 +1,48 @@
+name: Bug Report
+description: Report a bug in ZShield
+labels: ["bug"]
+body:
+  - type: textarea
+    id: description
+    attributes:
+      label: Description
+      description: What happened? What did you expect?
+    validations:
+      required: true
+
+  - type: textarea
+    id: reproduction
+    attributes:
+      label: Steps to Reproduce
+      description: How can we reproduce this bug?
+    validations:
+      required: true
+
+  - type: input
+    id: version
+    attributes:
+      label: ZShield Version
+      description: Output of `zshield --version`
+    validations:
+      required: true
+
+  - type: dropdown
+    id: network
+    attributes:
+      label: Network
+      options:
+        - Testnet
+        - Mainnet
+    validations:
+      required: true
+
+  - type: dropdown
+    id: component
+    attributes:
+      label: Component
+      options:
+        - CLI (zshield)
+        - Core library (zshield-core)
+        - Facilitator (zshield-facilitator)
+    validations:
+      required: true

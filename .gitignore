@@ -1,0 +1,28 @@
+/target
+**/*.rs.bk
+*.swp
+*.swo
+*~
+
+# Wallet data (never commit)
+*.sqlite
+*.sqlite-journal
+*.db
+*.db-journal
+zshield.toml
+
+# Secrets
+.env
+*.key
+*.pem
+
+# IDE
+.idea/
+.vscode/
+*.code-workspace
+
+# macOS
+.DS_Store
+
+# Proof parameters (large files, downloaded at runtime)
+*.params
