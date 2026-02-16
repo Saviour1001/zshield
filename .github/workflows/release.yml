@@ -47,7 +47,7 @@ jobs:
           tar czf ../../../zshield-${{ matrix.target }}.tar.gz zshield zshield-facilitator || true
           cd ../../..
 
-      - uses: actions/upload-artifact@v4
+      - uses: actions/upload-artifact@v6
         with:
           name: zshield-${{ matrix.target }}
           path: zshield-*.tar.gz
