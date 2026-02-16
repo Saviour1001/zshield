@@ -26,7 +26,7 @@ zcash_address = "0.10"
 zcash_keys = { version = "0.12", features = ["sapling", "orchard", "transparent-inputs"] }
 orchard = "0.11"
 rusqlite = "0.37"
-sapling-crypto = "0.5"
+sapling-crypto = "0.6"
 zip32 = "0.2"
 tonic = "0.14"
 
